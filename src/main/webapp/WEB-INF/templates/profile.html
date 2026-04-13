@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+//1. Lỗi ở restaurantName trong khi ở model là name và 2. value="Mở cửa" trong khi kiểu dữ liệu của nó là boolean
+    <form th:action="@{/merchant/update-profile}" th:object="${restaurantProfile}" method="post">
+        <label>Tên cửa hàng: </label>
+        <input type="text" th:field="*{name}">
+
+        <label>Số điện thoại: </label>
+        <input type="text" th:field="*{phone}">
+
+        <label>Đang mở cửa: </label>
+        <input type="checkbox" th:field="*{active}">
+    </form>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Việc lặp lại này vi phạm quy tắc DRY(Không lặp lại cùng một logic ở nhiều nơi)
+Nếu ở rộng 20 giao diện thì:
++Phải sửa 20 chỗ nếu thay đổi logic (ví dụ thêm "Ăn vặt")
++Dễ quên sửa 1 chỗ
++Code phình to, khó đọc, khó maintain
++Vi phạm luôn Single Responsibility Principle (SRP)

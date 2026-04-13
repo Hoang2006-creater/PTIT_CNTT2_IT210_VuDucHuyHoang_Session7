@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form action="/add-combo" method="post" enctype="multipart/form-data">
+
+    <p th:if="${error}" th:text="${error}" style="color:red;"></p>
+    <p th:if="${success}" th:text="${success}" style="color:green;"></p>
+
+    <input type="text" name="name" placeholder="Tên combo" required>
+
+    <h4>Chọn món:</h4>
+    <input type="checkbox" name="items" value="Phở"> Phở<br>
+    <input type="checkbox" name="items" value="Bún"> Bún<br>
+    <input type="checkbox" name="items" value="Cơm"> Cơm<br>
+    <input type="checkbox" name="items" value="Trà sữa"> Trà sữa<br>
+
+    <h4>Upload banner:</h4>
+    <input type="file" name="banner" required>
+
+    <button type="submit">Tạo combo</button>
+</form>
+</body>
+</html>
